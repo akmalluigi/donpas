@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3069698d4729014e8d2175341c5b8ac, type: 3}
+  m_Name: Day2
+  m_EditorClassIdentifier: Assembly-CSharp::DontPass.DayConfig
+  dayNumber: 2
+  briefing: 'Laporan: anomali mulai meniru pendatang yang lolos kemarin. Periksa lebih teliti.'
+  characters:
+  - {fileID: 11400000, guid: ce9772a5091829c46a43afd4c3ec70db, type: 2}
+  - {fileID: 11400000, guid: 0bf40a2080abf354d826f4f65d311cef, type: 2}
+  - {fileID: 11400000, guid: 4504a5f02d7559041be7f689d5d91d49, type: 2}
+  - {fileID: 11400000, guid: fb5756d077e88624f84bfefde780fa92, type: 2}
+  - {fileID: 11400000, guid: 1d0dbd4fffc5c5a48b5635c89097b3d8, type: 2}

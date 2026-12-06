@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62d7d0c47aa6d954fb1acb0eadce3af5, type: 3}
+  m_Name: Anomaly_Agnes
+  m_EditorClassIdentifier: Assembly-CSharp::DontPass.CharacterData
+  displayName: Agnes (anomali)
+  isAnomaly: 1
+  portrait: {fileID: 21300000, guid: be663b70a504c9042899ad9f2cd0bb80, type: 3}
+  enragedSprite: {fileID: 21300000, guid: 0be0baf9a917bb9469caa25f19225c1a, type: 3}
+  idCardSprite: {fileID: 21300000, guid: b2df05c7d6fa2974abdbc8b3658f81ef, type: 3}
+  idNumber: 1749028375834895234662
+  fullName: AGNES AYON
+  address: TAG, SOUTH, 6784
+  birthDate: 19/01/2040
+  country: ENDONESIA
+  sex: FEMALE
+  bloodType: AB
+  eyeColour: RED
+  validUntil: 07/12/2065
+  eyeState: 1
+  bag: {fileID: 11400000, guid: 8aaa4b6d7c53314498d6c9c970c1fcca, type: 2}
+  bagItems:
+  - label: Buku catatan medis.
+    icon: {fileID: 21300000, guid: ff42d14aff8d4e140a97f5f8689a4fbb, type: 3}
+    suspicious: 0
+  - label: Kantong darah. Setengah kosong.
+    icon: {fileID: 21300000, guid: 38c8ab04e374b0d4bab65cc335e5e155, type: 3}
+    suspicious: 1
+  - label: Pensil yang digigiti.
+    icon: {fileID: 21300000, guid: ec3a3eab5db6a5e499ec7215bce9b8d7, type: 3}
+    suspicious: 0
+  greeting: Sel-amat ma-lam, petugas!
+  interrogation:
+  - question: Siapa nama lengkapmu?
+    answer: Agnes... Ayon. Agnes Ayon. Agnes Ayon.
+  - question: Di mana alamatmu?
+    answer: TAG, selatan, 6784. Ada banyak rumput di sana.
+  - question: Kapan kamu lahir?
+    answer: Sembilan belas Januari... 2004.
+  - question: Apa tujuanmu ke karantina?
+    answer: Aku lapar. Maksudku... aku perawat.
+  voicePitch: 1.3
+  tells: 'Telinga kuda (tidak ada di foto ID); mata merah tanpa pupil normal; kantong darah; tahun lahir 2004 (ID: 2040).'

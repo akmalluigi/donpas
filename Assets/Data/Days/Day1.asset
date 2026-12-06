@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3069698d4729014e8d2175341c5b8ac, type: 3}
+  m_Name: Day1
+  m_EditorClassIdentifier: Assembly-CSharp::DontPass.DayConfig
+  dayNumber: 1
+  briefing: Shift pertama. Cocokkan wajah dengan foto ID dan gunakan semua alat di meja.
+  characters:
+  - {fileID: 11400000, guid: 4504a5f02d7559041be7f689d5d91d49, type: 2}
+  - {fileID: 11400000, guid: 5e69ed10e0035cf45aa8567eb7127928, type: 2}
+  - {fileID: 11400000, guid: b2b179db92ce4a945bd82671d9c4bffd, type: 2}
+  - {fileID: 11400000, guid: dc091094c4415e045a05e91ae4d5d95a, type: 2}

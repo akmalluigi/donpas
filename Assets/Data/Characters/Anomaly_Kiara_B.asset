@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62d7d0c47aa6d954fb1acb0eadce3af5, type: 3}
+  m_Name: Anomaly_Kiara_B
+  m_EditorClassIdentifier: Assembly-CSharp::DontPass.CharacterData
+  displayName: Kiara (anomali B)
+  isAnomaly: 1
+  portrait: {fileID: 21300000, guid: 837678225f2696146bdda8ca9d8a52d6, type: 3}
+  enragedSprite: {fileID: 21300000, guid: a475fe24af3577347af57bf178ff0782, type: 3}
+  idCardSprite: {fileID: 21300000, guid: ee176517e0ad6664a8c5a56d44c3422a, type: 3}
+  idNumber: 1698234508913465890234
+  fullName: NAYA KIARA
+  address: BDG, SOUTH, 3489
+  birthDate: 15/11/2047
+  country: ENDONESIA
+  sex: FEMALE
+  bloodType: O
+  eyeColour: RED
+  validUntil: 15/11/2066
+  eyeState: 1
+  bag: {fileID: 11400000, guid: 9a476ed3385f64b49be731522ec813bc, type: 2}
+  bagItems:
+  - label: Bola sepak.
+    icon: {fileID: 21300000, guid: e6a917e3be2a6904190ec6a3c497f52e, type: 3}
+    suspicious: 0
+  - label: Kacamata merah, lensanya pecah.
+    icon: {fileID: 21300000, guid: 13d2762d2f3a24e478164801d4f96416, type: 3}
+    suspicious: 0
+  - label: Gelas kaca.
+    icon: {fileID: 21300000, guid: b982b11fe2d0b1043a6905691ed22a35, type: 3}
+    suspicious: 0
+  greeting: ...Yo.
+  interrogation:
+  - question: Siapa nama lengkapmu?
+    answer: Naya... Kiara?
+  - question: Di mana alamatmu?
+    answer: BDG, sektor selatan, 3489.
+  - question: Kapan kamu lahir?
+    answer: Lima belas November 2047.
+  - question: Apa tujuanmu ke karantina?
+    answer: Kenapa kau terus menatap wajahku, petugas?
+  voicePitch: 0.95
+  tells: Rambut beruban dan plester di wajah (tidak ada di ID); mata merah; ragu menyebut namanya.

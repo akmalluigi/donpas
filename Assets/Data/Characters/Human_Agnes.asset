@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62d7d0c47aa6d954fb1acb0eadce3af5, type: 3}
+  m_Name: Human_Agnes
+  m_EditorClassIdentifier: Assembly-CSharp::DontPass.CharacterData
+  displayName: Agnes
+  isAnomaly: 0
+  portrait: {fileID: 21300000, guid: 71a9b4fbdc9e2e7418239f76d9efa530, type: 3}
+  enragedSprite: {fileID: 0}
+  idCardSprite: {fileID: 21300000, guid: b2df05c7d6fa2974abdbc8b3658f81ef, type: 3}
+  idNumber: 1749028375834895234662
+  fullName: AGNES AYON
+  address: TAG, SOUTH, 6784
+  birthDate: 19/01/2040
+  country: ENDONESIA
+  sex: FEMALE
+  bloodType: AB
+  eyeColour: RED
+  validUntil: 07/12/2065
+  eyeState: 0
+  bag: {fileID: 11400000, guid: 8aaa4b6d7c53314498d6c9c970c1fcca, type: 2}
+  bagItems:
+  - label: Buku catatan medis.
+    icon: {fileID: 21300000, guid: ff42d14aff8d4e140a97f5f8689a4fbb, type: 3}
+    suspicious: 0
+  - label: Pensil.
+    icon: {fileID: 21300000, guid: ec3a3eab5db6a5e499ec7215bce9b8d7, type: 3}
+    suspicious: 0
+  - label: Salep luka.
+    icon: {fileID: 21300000, guid: c27968e90acfea44f9891dc2a40f18c1, type: 3}
+    suspicious: 0
+  greeting: Selamat malam, petugas! Aku bawa surat tugas dari klinik.
+  interrogation:
+  - question: Siapa nama lengkapmu?
+    answer: Agnes Ayon.
+  - question: Di mana alamatmu?
+    answer: TAG, sektor selatan, 6784.
+  - question: Kapan kamu lahir?
+    answer: Sembilan belas Januari 2040.
+  - question: Apa tujuanmu ke karantina?
+    answer: Aku perawat. Mereka butuh tenaga medis di dalam.
+  voicePitch: 1.1
+  tells: Manusia. Mata merah memang tercatat di ID.

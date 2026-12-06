@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62d7d0c47aa6d954fb1acb0eadce3af5, type: 3}
+  m_Name: Human_Kiara
+  m_EditorClassIdentifier: Assembly-CSharp::DontPass.CharacterData
+  displayName: Kiara
+  isAnomaly: 0
+  portrait: {fileID: 21300000, guid: 1f0cea8b2a7011d49add57839300e08f, type: 3}
+  enragedSprite: {fileID: 0}
+  idCardSprite: {fileID: 21300000, guid: ee176517e0ad6664a8c5a56d44c3422a, type: 3}
+  idNumber: 1698234508913465890234
+  fullName: NAYA KIARA
+  address: BDG, SOUTH, 3489
+  birthDate: 15/11/2047
+  country: ENDONESIA
+  sex: FEMALE
+  bloodType: O
+  eyeColour: RED
+  validUntil: 15/11/2066
+  eyeState: 0
+  bag: {fileID: 11400000, guid: 9a476ed3385f64b49be731522ec813bc, type: 2}
+  bagItems:
+  - label: Kemeja ganti.
+    icon: {fileID: 21300000, guid: c5c3f2b69b47fb04e985ebb14d7ec1f8, type: 3}
+    suspicious: 0
+  - label: Kamera dan tali leher.
+    icon: {fileID: 21300000, guid: 12f3d69fdba196147a1339da82e9a900, type: 3}
+    suspicious: 0
+  - label: Satu set kartu remi.
+    icon: {fileID: 21300000, guid: 5628ae416629db54ab4f9cb8e5aa5067, type: 3}
+    suspicious: 0
+  greeting: Yo. Jangan lama-lama, ya.
+  interrogation:
+  - question: Siapa nama lengkapmu?
+    answer: Naya Kiara.
+  - question: Di mana alamatmu?
+    answer: BDG, sektor selatan, 3489.
+  - question: Kapan kamu lahir?
+    answer: Lima belas November 2047.
+  - question: Apa tujuanmu ke karantina?
+    answer: Aku fotografer. Aku mendokumentasikan pengungsian.
+  voicePitch: 1
+  tells: Manusia. Semua data cocok.
